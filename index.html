@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body class="bg-gray-950 h-full">
+    <div class="flex justify-center p-8 gap-8">
+      <button
+        class="open-modal text-white text-xl px-4 py-1 border border-gray-600 bg-gray-600 rounded-xl hover:border-gray-400 hover:bg-gray-400 transition duration-700 cursor-pointer"
+      >
+        show 1
+      </button>
+      <button
+        class="open-modal text-white text-xl px-4 py-1 border border-gray-600 bg-gray-600 rounded-xl hover:border-gray-400 hover:bg-gray-400 transition duration-700 cursor-pointer"
+      >
+        show 2
+      </button>
+      <button
+        class="open-modal text-white text-xl px-4 py-1 border border-gray-600 bg-gray-600 rounded-xl hover:border-gray-400 hover:bg-gray-400 transition duration-700 cursor-pointer"
+      >
+        show 3
+      </button>
+    </div>
+    <div
+      class="modal hidden w-150 max-sm:w-90 justify-center flex flex-col mx-auto bg-gray-600 px-8 py-6 rounded-xl relative z-60"
+    >
+      <i
+        class="close-modal fas fa-times text-3xl cursor-pointer hover:text-gray-200 transition duration-700 text-white absolute top-4 right-6"
+      ></i>
+      <p class="text-2xl font-mono mb-2 text-white mt-8 max-sm:text-lg">
+        Iam Ramadan mohammed {Ercymouse}😎⚡
+      </p>
+      <p class="text-gray-400 mb-8 max-sm:text-sm">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti id
+        illo temporibus quis sed explicabo veniam eius iusto dicta, repellat
+        molestiae impedit labore, aperiam, unde cupiditate obcaecati quae rem
+        provident fuga perspiciatis soluta distinctio? Impedit aperiam odio
+        nihil fuga, amet enim dolore dolorem voluptatibus vitae culpa magni
+        reiciendis est voluptatem. Porro, deleniti recusandae magnam suscipit,
+        culpa tempora ducimus illum doloremque consectetur quis odit modi
+        voluptatibus nisi accusamus hic aspernatur provident beatae sequi ea
+        eligendi laboriosam labore a nobis. Nobis magnam consectetur, fugiat
+        quam cupiditate minima veniam tenetur nemo, eligendi ullam inventore!
+        Autem, modi iste. Blanditiis quisquam corrupti eum voluptas ipsam.
+      </p>
+    </div>
+    <div
+      class="bg-blur hidden h-screen w-screen backdrop-blur-xl bg-white/10 absolute top-0 left-0 z-50"
+    ></div>
+    <script src="script.js"></script>
+  </body>
+</html>
